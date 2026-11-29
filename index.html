@@ -54,6 +54,9 @@ p{margin:.5em 0}
 .nav-in{max-width:560px;margin:0 auto;display:flex;justify-content:space-around;gap:4px}
 .nav button{flex:1;background:none;border:2px solid transparent;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 2px;border-radius:10px;color:var(--muted);font-weight:800;font-size:11px;cursor:pointer}
 .nav button svg{width:24px;height:24px}
+.nav .nic{display:flex;align-items:center;justify-content:center;width:36px;height:34px;line-height:0}
+.nav .nic img{width:36px;height:36px;object-fit:contain;margin:-1px 0}
+.nav button:not(.on) .nic img{filter:saturate(.75);opacity:.85}
 .nav button.on{color:var(--ink);background:var(--yellow);border-color:var(--ink);box-shadow:2px 2px 0 var(--ink)}
 
 /* buttons */
@@ -1912,9 +1915,13 @@ function header(){
   return '<header class="top"><div class="brand">' + creatureSVG(byBase('go'), 3, 42, 'Past Masters') + '<div><div class="brand-name">Past Masters</div><div class="brand-sub">' + c + ' / ' + P.length + ' capturés</div></div></div>' +
     '<div class="top-right"><button class="help" data-act="guide" aria-label="Guide et règles">?</button><button class="trainer-chip" data-act="tab" data-arg="trainer" aria-label="Profil de dresseur"><span class="row"><span class="tname">' + esc(S.trainer) + '</span><span class="lvl">Niv. ' + trainerLevel() + '</span></span><span class="xpbar"><span style="width:' + (S.xp % 100) + '%"></span></span></button></div></header>';
 }
+function navIcon(id){
+  var base = 'img/icones/' + id, u = asset(base);
+  return '<span class="nic"' + (u ? '' : assetAttr(base, 'img')) + '>' + (u ? '<img src="' + u + '" alt="">' : ICON[id]) + '</span>';
+}
 function nav(){
   var tabs = [['explore', 'Explorer'], ['dex', 'Morphdex'], ['labo', 'Labo'], ['arena', 'Arène'], ['trainer', 'Dresseur']];
-  return '<nav class="nav" aria-label="Navigation"><div class="nav-in">' + tabs.map(function(t){ return '<button class="' + (UI.tab === t[0] ? 'on' : '') + '" data-act="tab" data-arg="' + t[0] + '"' + (UI.tab === t[0] ? ' aria-current="page"' : '') + '>' + ICON[t[0]] + '<span>' + t[1] + '</span></button>'; }).join('') + '</div></nav>';
+  return '<nav class="nav" aria-label="Navigation"><div class="nav-in">' + tabs.map(function(t){ return '<button class="' + (UI.tab === t[0] ? 'on' : '') + '" data-act="tab" data-arg="' + t[0] + '"' + (UI.tab === t[0] ? ' aria-current="page"' : '') + '>' + navIcon(t[0]) + '<span>' + t[1] + '</span></button>'; }).join('') + '</div></nav>';
 }
 function render(){
   var app = document.getElementById('app');
