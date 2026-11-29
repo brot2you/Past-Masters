@@ -383,6 +383,57 @@ textarea.code{width:100%;min-height:80px;font:13px/1.3 ui-monospace,Menlo,Consol
   .tc-fl{width:84px}
   .sfx{font-size:32px}
 }
+
+/* images ajoutées (dossier img/) */
+.stage.has-bg,.field.has-bg{background-size:cover;background-position:center}
+.stage.has-bg::before{background:radial-gradient(circle at 50% 56%,rgba(255,255,255,.6) 18%,rgba(255,255,255,0) 58%)}
+.field.has-bg::before{background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,0) 40%,rgba(22,19,31,.12))}
+.lbanner{display:none;width:100%;aspect-ratio:1000/364;max-height:180px;margin:14px 0 4px;border:3px solid var(--ink);border-radius:6px;box-shadow:5px 5px 0 var(--pink);background-size:cover;background-position:center}
+.lbanner.has-bg{display:block}
+.stage.has-bg.sil .sp,.has-bg .sil .sp{filter:brightness(0) drop-shadow(0 0 3px #fff) drop-shadow(0 0 6px rgba(255,255,255,.8)) !important}
+.stage.has-bg.sil .crit{opacity:1}
+/* ligue */
+.pt{position:relative;display:inline-block;flex:none;border:3px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--pcl,#fff);line-height:0}
+.pt svg,.pt img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top}
+.pt.locked svg,.pt.locked img{filter:brightness(0);opacity:.5}
+.lprog{display:flex;flex-direction:column;gap:8px;background:#fff;border:3px solid var(--ink);border-radius:8px;padding:10px 12px;box-shadow:4px 4px 0 var(--pink)}
+.lprog strong{font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:17px;display:block}
+.insignes{display:flex;flex-wrap:wrap;gap:5px}
+.ins{display:inline-block;width:34px;height:34px;line-height:0;flex:none}
+.ins svg,.ins img{width:100%;height:100%;object-fit:contain}
+.ins.off{filter:grayscale(1);opacity:.28}
+.lgroup{margin:22px 0 8px;display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.lcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.lcard{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;background:#fff;border:3px solid var(--ink);border-radius:8px;padding:12px 8px 10px;cursor:pointer;box-shadow:5px 5px 0 var(--pc);min-width:0;color:var(--ink);background-image:radial-gradient(circle,var(--pc) 1.3px,transparent 1.8px);background-size:9px 9px;background-position:0 0}
+.lcard::before{content:'';position:absolute;left:0;right:0;bottom:0;height:62%;background:#fff;pointer-events:none}
+.lcard>*{position:relative}
+.lcard:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--pc)}
+.lc-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.lcard b,.tm-id h2{font-family:'Mochiy Pop One',sans-serif;font-weight:400;font-size:16px;line-height:1.15}
+.lt{font-size:12px;font-weight:800;color:var(--muted);line-height:1.25}
+.lst{position:absolute;top:6px;right:6px;z-index:2;font-size:10.5px;font-weight:800;border:2px solid var(--ink);border-radius:999px;padding:0 7px;background:#fff;color:var(--ink)}
+.lst.ok{background:var(--okbg)}
+.lst.new{background:var(--yellow)}
+.lcard.locked{background-color:var(--surface2);box-shadow:3px 3px 0 #bdb8cc}
+.lcard.locked::before{background:var(--surface2)}
+.lcard.champ{grid-column:1/-1;flex-direction:row;text-align:left;gap:14px;padding:14px}
+.lcard.champ::before{height:100%;background:linear-gradient(100deg,#fff 45%,rgba(255,255,255,.7))}
+.lcard.champ b{font-size:20px}
+.tsheet .tm-head{display:flex;align-items:center;gap:14px}
+.tm-id{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.tm-id h2{font-size:24px}
+.tm-id .lst{position:static;align-self:flex-start;margin-top:4px}
+.tsheet .ins{width:46px;height:46px}
+.tm-q{max-width:100%;margin-top:22px}
+.tm-list{margin:12px 0 0}
+.tm-tip{margin-top:12px;background:var(--surface2);border-left:5px solid var(--pc);border-radius:4px;padding:8px 10px;font-size:14px}
+.opp-id{display:flex;align-items:center;gap:6px}
+.opp-id .pt{border-width:2px;border-radius:8px}
+.res-face{display:flex;flex-direction:column;align-items:center;margin-top:10px}
+.res-face .bubble{max-width:100%}
+.ins-new{display:flex;align-items:center;gap:12px;justify-content:center;font-weight:800}
+.ins-new .ins{width:56px;height:56px}
+@media (max-width:370px){.lcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <style id="sprites">
 .sp-ankylo-1{background-image:url(data:image/webp;base64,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)}
@@ -660,6 +711,149 @@ var TYPES = {
 };
 var TYPE_ORDER = ['roc','jumeau','boomerang','legende'];
 var BEATS = {jumeau:'roc', roc:'boomerang', boomerang:'legende', legende:'jumeau'};
+
+/* ---------- ligue des dresseurs ---------- */
+var LEAGUE = [
+  {id:'maya', group:'route', name:'Maya', title:'Gardienne de la Carrière', fams:['roc'], ico:'roc', n:2, st:1, qcm:true, dur:20000, color:'#a3876b', light:'#f0e4d4', hair:'#5a3a22', skin:'#f1c7a1',
+    look:'a cheerful girl around 13 with two long brown braids, a yellow miner hard hat with a headlamp, dusty denim overalls, holding a small pickaxe on her shoulder',
+    intro:'Mes Rocs ne changent jamais de forme : cut, cut, cut. Voyons si toi, tu tiens le choc !', win:'Solide comme un Roc… Tu as mérité mon insigne.', lose:'Cut, cut, cut ! Retourne t\'entraîner à la Carrière.'},
+  {id:'noe', group:'route', name:'Noé', title:'Sonneur d\'Échos', fams:['echo'], ico:'jumeau', n:2, st:1, qcm:true, dur:20000, color:'#8a5cff', light:'#e6dcff', hair:'#2b1d4a', skin:'#c98c63',
+    look:'a calm boy around 14 with curly black hair, big purple over-ear headphones, a hoodie with sound-wave prints, holding a small brass gong',
+    intro:'Écoute bien… brought, bought, thought, caught : tout résonne en -ought et -aught.', win:'Ton écho est plus fort que le mien. Bravo !', lose:'Tu n\'as pas entendu l\'écho ? Brought, bought, thought…'},
+  {id:'ines', group:'route', name:'Inès', title:'Surfeuse du Courant', fams:['courant'], ico:'jumeau', n:3, st:1, qcm:true, dur:20000, color:'#e6b800', light:'#fff4c2', hair:'#1e1e1e', skin:'#a8714d',
+    look:'a sporty girl around 15 with a high black ponytail, a yellow and black wetsuit with lightning bolts, holding a surfboard crackling with electricity',
+    intro:'Sur ma vague, tout finit en -t : keep, kept ; sleep, slept. Accroche-toi !', win:'Tu as surfé le courant mieux que moi. Respect !', lose:'Tu as bu la tasse ! Révise tes -t : kept, slept, felt…'},
+  {id:'sami', group:'route', name:'Sami', title:'Marchand conteur', fams:['paye', 'conteur', 'debout'], ico:'jumeau', n:3, st:1, qcm:false, dur:15000, color:'#2fae66', light:'#d4f5e1', hair:'#3b2416', skin:'#d9a27a',
+    look:'a friendly teenage boy around 15 with short wavy hair, a green market apron over a striped shirt, a coin pouch at his belt, holding an open storybook',
+    intro:'Je vends, je raconte, je reste debout : paid, sold, told, stood. Tu achètes ?', win:'Marché conclu : tu repars avec mon insigne !', lose:'Pas de remise aujourd\'hui ! Paid, said, sold, told, stood…'},
+  {id:'lou', group:'route', name:'Lou', title:'La Solitaire', fams:['solo'], ico:'jumeau', n:3, st:2, qcm:false, dur:15000, color:'#ff3d7f', light:'#ffd3e2', hair:'#e8e0f0', skin:'#f3d3bf',
+    look:'a mysterious girl around 15 with short silver hair partly covering one eye, a pink hooded cape, fingerless gloves, a lone wolf pendant',
+    intro:'Mes verbes n\'ont pas de famille. Il faut les connaître par cœur… comme moi.', win:'Tu connais mes solitaires par cœur. Impressionnant.', lose:'Had, made, got, found… Apprends-les par paires.'},
+  {id:'hugo', group:'route', name:'Hugo', title:'Lanceur de Boomerang', fams:['boomerang'], ico:'boomerang', n:3, st:2, qcm:false, dur:15000, color:'#ff8a1f', light:'#ffe2c4', hair:'#c8641e', skin:'#f0bd94',
+    look:'an energetic boy around 14 with spiky ginger hair, an orange bandana, a sleeveless explorer vest with many pockets, catching a wooden boomerang',
+    intro:'Ce qui part revient toujours : come, came, come ! Attention au retour…', win:'Mon boomerang m\'est revenu dans la figure. Bien joué !', lose:'Come, came, come ; run, ran, run. Ça revient toujours !'},
+  {id:'jade', group:'route', name:'Jade', title:'Étoile de la Mélodie', fams:['melodie'], ico:'legende', n:3, st:2, qcm:false, dur:15000, color:'#e0479e', light:'#fbd6eb', hair:'#18a58a', skin:'#f6d2b8',
+    look:'a pop idol girl around 15 with long jade-green twin tails, a sparkly pink stage outfit, a star-shaped microphone, musical notes floating around her',
+    intro:'Chante avec moi : i, a, u ! Sing, sang, sung. Tu connais la chanson ?', win:'Tu chantes juste ! Voici mon insigne.', lose:'Fausse note ! Sing, sang, sung ; swim, swam, swum.'},
+  {id:'nathan', group:'route', name:'Nathan', title:'Pilote du Vent', fams:['vent'], ico:'legende', n:3, st:2, qcm:false, dur:15000, color:'#5fb526', light:'#e1f6cf', hair:'#6b4a2b', skin:'#f2c9a0',
+    look:'an adventurous boy around 15 with messy light-brown hair, vintage aviator goggles on his forehead, a brown leather aviator jacket with a long green scarf blowing in the wind',
+    intro:'Deux souffles : -ew au prétérit, -n au participe. Grow, grew, grown. Décollage !', win:'Tu as le vent en poupe. Atterrissage réussi !', lose:'Turbulences ! Fly, flew, flown ; know, knew, known.'},
+  {id:'yuki', group:'route', name:'Yuki', title:'Reine du Givre', fams:['givre'], ico:'legende', n:3, st:2, qcm:false, dur:15000, color:'#2f9fe0', light:'#d2ecfc', hair:'#bfe6ff', skin:'#f7e1d4',
+    look:'an elegant girl around 16 with long icy pale-blue hair, a white and sky-blue figure-skating outfit with snowflake patterns, a tiara of ice crystals',
+    intro:'Tout gèle en o : speak, spoke, spoken. Ne glisse pas sur mes verbes !', win:'Tu as brisé la glace. Mon insigne est à toi.', lose:'Gelé sur place ! Speak, spoke, spoken ; break, broke, broken.'},
+  {id:'zoe', group:'route', name:'Zoé', title:'Chasseuse de Tempêtes', fams:['tempete'], ico:'legende', n:3, st:[2, 2, 3], qcm:false, dur:15000, color:'#4b55d6', light:'#dcdfff', hair:'#2a1a12', skin:'#8d5a3b',
+    look:'a bold girl around 16 with big curly dark hair, a bright indigo raincoat, a storm-chaser tablet in hand, lightning in the background clouds',
+    intro:'Le vent tourne puis revient : write, wrote, written. Tu sens l\'orage ?', win:'Tu as traversé la tempête. Chapeau !', lose:'Foudroyé ! Write, wrote, written ; drive, drove, driven.'},
+  {id:'malik', group:'route', name:'Malik', title:'Pirate des Marées', fams:['morsure', 'maree'], ico:'legende', n:3, st:[2, 2, 3], qcm:false, dur:15000, color:'#0fa3a3', light:'#cdf4f2', hair:'#111111', skin:'#7a4a2e',
+    look:'a cool teenage pirate boy around 16 with dreadlocks tied back, a teal pirate coat, a tricorn hat, a friendly little shark plush hanging from his belt',
+    intro:'Ça mord et ça remonte : bite, bit, bitten ; take, took, taken. À l\'abordage !', win:'Tu m\'as coulé ! Prends mon insigne, moussaillon.', lose:'Mordu ! Take, took, taken ; shake, shook, shaken.'},
+  {id:'rose', group:'route', name:'Rose', title:'Jardinière des Épines', fams:['epine', 'don'], ico:'legende', n:3, st:[2, 2, 3], qcm:false, dur:15000, color:'#d64545', light:'#ffd9d9', hair:'#f08a3c', skin:'#f9d9c4',
+    look:'a kind but mischievous girl around 15 with wavy orange hair, a red gardening apron, a straw hat with a rose, holding pruning shears and a wrapped gift',
+    intro:'Ça pique et ça rime : wear, wore, worn. Et je donne : give, gave, given.', win:'Tu as évité toutes mes épines. Voici mon cadeau !', lose:'Aïe, ça pique ! Wear, wore, worn ; tear, tore, torn.'},
+  {id:'leon', group:'route', name:'Léon', title:'Gardien du Volcan', fams:['legende'], ico:'legende', n:3, st:[2, 3, 3], qcm:false, dur:15000, color:'#9b5cff', light:'#eadcff', hair:'#f2f2f2', skin:'#e8b48c',
+    look:'a confident older teen around 17 with white spiky hair, a heat-resistant purple volcanologist suit with orange stripes, glowing lava rocks floating around',
+    intro:'Ici, pas de règle : be, was, been ; go, went, gone. Seuls les plus forts passent.', win:'Tu as dompté les Légendaires du Volcan. Le Conseil t\'attend.', lose:'Le Volcan t\'a brûlé les ailes. Go, went, gone !'},
+  {id:'bastien', group:'conseil', name:'Bastien', title:'Maître des Rocs', type:'roc', ico:'roc', n:3, st:3, qcm:false, dur:12000, color:'#7d6247', light:'#eadbc8', hair:'#2b2b2b', skin:'#c48a5c',
+    look:'a tall calm young man around 20 with a black topknot, a stone-grey martial arts gi with a brown belt, standing like a mountain, small boulders orbiting him',
+    intro:'Membre du Conseil. Mes Rocs sont au stade final. Une seule forme… mais aucune erreur permise.', win:'Rien ne t\'ébranle. Tu as ma bénédiction.', lose:'Un Roc ne bouge pas. Toi, tu as tremblé.'},
+  {id:'clara', group:'conseil', name:'Clara', title:'Maîtresse des Jumeaux', type:'jumeau', ico:'jumeau', n:3, st:3, qcm:false, dur:12000, color:'#14c2a3', light:'#c9f8ee', hair:'#1d3557', skin:'#f4d1bc',
+    look:'a graceful young woman around 20 with a sleek navy bob haircut, an elegant teal outfit split in two symmetrical halves, holding a hand mirror that shows her twin reflection',
+    intro:'Membre du Conseil. Prétérit et participe, comme deux reflets. Sauras-tu les distinguer de la base ?', win:'Tes réponses sont le reflet parfait des miennes.', lose:'Ton reflet s\'est brouillé. Kept, kept ; told, told.'},
+  {id:'diego', group:'conseil', name:'Diego', title:'Maître des Boomerangs', type:'boomerang', ico:'boomerang', n:3, st:3, qcm:false, dur:12000, color:'#e56b00', light:'#ffdcbd', hair:'#3a2214', skin:'#b87a52',
+    look:'a charismatic young man around 21 with a short beard and a flat cap, an orange and black athletic jacket, spinning three glowing boomerangs around him',
+    intro:'Membre du Conseil. Mes Boomerangs reviennent plus vite qu\'avant. Garde les yeux ouverts !', win:'Tu les as tous rattrapés. Incroyable.', lose:'Retour à l\'envoyeur ! Come, came, come.'},
+  {id:'selma', group:'conseil', name:'Selma', title:'La Grande Stratège', all:true, ico:'all', n:3, st:3, qcm:false, dur:12000, color:'#16131f', light:'#ece9f5', hair:'#5b2a86', skin:'#e7b995',
+    look:'a sharp-eyed young woman around 22 with long dark purple hair and round glasses, a black and white chessboard-patterned coat, holding a glowing chess queen piece',
+    intro:'Dernier membre du Conseil. Tous les types, toutes les familles. Je connais déjà ton prochain coup.', win:'Échec et mat… pour moi. La Championne t\'attend.', lose:'Échec et mat. Révise toutes tes familles.'},
+  {id:'lexa', group:'champion', name:'Lexa', title:'Championne de l\'Arène', type:'legende', ico:'legende', n:3, st:3, qcm:false, dur:10000, color:'#ff3d7f', light:'#ffd3e2', hair:'#ff5fa2', skin:'#f6d0b6',
+    look:'a legendary champion young woman around 22 with long flowing hot-pink hair, a white and gold champion coat with a pink cape, a confident smile, a crown-shaped hairpin, golden sparkles',
+    intro:'Je suis Lexa, la Championne. Mes Légendaires sont au sommet. Tu as dix secondes par réponse. Prêt ?', win:'Tu es le nouveau maître du passé. Past Master !', lose:'Pas encore… Reviens quand tes Légendaires seront prêts.'}
+];
+var PASSER = {id:'passage', name:'Dresseur de passage', color:'#56506b', light:'#ece9f5', hair:'#16131f', skin:'#f1c7a1', intro:'', win:'Bien joué ! On se recroisera.', lose:'Pas cette fois ! Entraîne-toi encore.'};
+var LIDX = {};
+LEAGUE.forEach(function(T, i){ T.i = i; LIDX[T.id] = T; });
+var LGROUPS = [['route', 'La Route des Familles', 'Un dresseur par famille de verbes. Bats-les dans l\'ordre.'], ['conseil', 'Le Conseil des Quatre', 'Morphs au stade final, 12 secondes par réponse.'], ['champion', 'La Championne', 'Légendaires au stade final, 10 secondes par réponse.']];
+function lWins(T){ return (S.league && S.league[T.id]) || 0; }
+function lBeaten(T){ return lWins(T) > 0; }
+function lUnlocked(T){ return !!(S.unlockAll || S.leagueOpen || T.i === 0 || lBeaten(LEAGUE[T.i - 1])); }
+function lCount(g){ return LEAGUE.filter(function(T){ return (!g || T.group === g) && lBeaten(T); }).length; }
+function lNext(){ for(var i = 0; i < LEAGUE.length; i++){ if(!lBeaten(LEAGUE[i])){ return LEAGUE[i]; } } return null; }
+function lStages(T){ return T.st instanceof Array ? T.st : [T.st, T.st, T.st]; }
+function lFilter(T){
+  if(T.fams){ return function(v){ return T.fams.indexOf(v.fam) > -1; }; }
+  if(T.type){ return function(v){ return v.type === T.type; }; }
+  return function(){ return true; };
+}
+function lTeam(T){
+  var P = pool(), f = lFilter(T), types = {};
+  VERBS.filter(f).forEach(function(v){ types[v.type] = true; });
+  var a = shuffle(P.filter(f));
+  function add(list){ if(a.length < T.n){ a = a.concat(shuffle(list.filter(function(v){ return a.indexOf(v) < 0; }))); } }
+  add(P.filter(function(v){ return types[v.type]; }));
+  add(VERBS.filter(f));
+  add(VERBS);
+  return a.slice(0, T.n);
+}
+function lSpec(T){
+  if(T.fams){ return T.fams.map(function(f){ return 'famille ' + esc(FAM[f].name) + ' (' + esc(FAM[f].pattern) + ')'; }).join(', '); }
+  if(T.type){ return typeChip(T.type) + ' ' + esc(TYPES[T.type].desc); }
+  return 'tous les types, toutes les familles';
+}
+function faceSVG(T){
+  return '<svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" fill="' + T.light + '"/>' +
+    '<path d="M10 104 C12 80 30 71 50 71 C70 71 88 80 90 104 Z" fill="' + T.color + '" stroke="#16131f" stroke-width="3"/>' +
+    '<path d="M43 64 h14 v10 h-14z" fill="' + T.skin + '" stroke="#16131f" stroke-width="3"/>' +
+    '<circle cx="50" cy="45" r="22" fill="' + T.skin + '" stroke="#16131f" stroke-width="3"/>' +
+    '<path d="M26 48 C21 22 40 13 52 15 C68 16 79 28 74 48 C70 37 60 30 49 31 C40 32 31 38 26 48 Z" fill="' + T.hair + '" stroke="#16131f" stroke-width="3" stroke-linejoin="round"/>' +
+    '<circle cx="42" cy="49" r="3.4" fill="#16131f"/><circle cx="58" cy="49" r="3.4" fill="#16131f"/><circle cx="43.2" cy="47.8" r="1.1" fill="#fff"/><circle cx="59.2" cy="47.8" r="1.1" fill="#fff"/>' +
+    '<circle cx="36" cy="56" r="3.2" fill="#ff3d7f" opacity=".35"/><circle cx="64" cy="56" r="3.2" fill="#ff3d7f" opacity=".35"/>' +
+    '<path d="M44 57 Q50 63 56 57" fill="none" stroke="#16131f" stroke-width="2.6" stroke-linecap="round"/></svg>';
+}
+function portrait(T, size, locked){
+  var base = 'img/dresseurs/' + T.id, u = asset(base);
+  return '<span class="pt' + (locked ? ' locked' : '') + '" style="width:' + size + 'px;height:' + size + 'px;--pcl:' + T.light + '"' + (u ? '' : assetAttr(base, 'img')) + '>' + (u ? '<img src="' + u + '" alt="">' : faceSVG(T)) + '</span>';
+}
+function insSVG(T){
+  var ic = T.ico === 'all' ? '<circle cx="12" cy="12" r="8" fill="#fff"/><circle cx="12" cy="12" r="4" fill="' + T.color + '"/>' : typeIcon(T.ico, 24).replace(/^<svg[^>]*>|<\/svg>$/g, '');
+  return '<svg viewBox="0 0 48 48" aria-hidden="true"><polygon points="24,2 43,13 43,35 24,46 5,35 5,13" fill="' + T.color + '" stroke="#16131f" stroke-width="3" stroke-linejoin="round"/><polygon points="24,8 38,16 38,32 24,40 10,32 10,16" fill="none" stroke="#fff" stroke-width="1.6" opacity=".6"/><g transform="translate(12 12)">' + ic + '</g></svg>';
+}
+function insigne(T, on){
+  var base = 'img/insignes/' + T.id, u = asset(base);
+  return '<span class="ins' + (on ? '' : ' off') + '" title="Insigne de ' + esc(T.name) + '"' + (u ? '' : assetAttr(base, 'img')) + '>' + (u ? '<img src="' + u + '" alt="">' : insSVG(T)) + '</span>';
+}
+function trainerSheet(T){
+  var open = lUnlocked(T), w = lWins(T), st = lStages(T), prev = T.i ? LEAGUE[T.i - 1] : null;
+  var grp = LGROUPS.filter(function(g){ return g[0] === T.group; })[0][1];
+  var h = '<div class="sheet tsheet" style="--pc:' + T.color + '"><div class="tm-head">' + portrait(T, 104, !open) + '<div class="tm-id"><span class="small">' + grp + (T.group === 'route' ? ' · n° ' + (T.i + 1) : '') + '</span><h2>' + (open ? esc(T.name) : '???') + '</h2><span class="lt">' + esc(T.title) + '</span>' + (w ? '<span class="lst ok">Battu' + (w > 1 ? ' ×' + w : '') + '</span>' : '') + '</div>' + (open ? insigne(T, w > 0) : '') + '</div>';
+  if(!open){
+    return h + '<p style="margin-top:14px">Bats d\'abord <b>' + esc(prev.name) + '</b> pour défier ce dresseur.</p><div class="modal-actions"><button class="btn btn-ghost" data-act="close">Fermer</button></div></div>';
+  }
+  h += '<p class="bubble tm-q">« ' + esc(T.intro) + ' »</p>';
+  var mx = Math.max.apply(null, st), mn = Math.min.apply(null, st);
+  h += '<ul class="glist tm-list"><li><b>Spécialité :</b> ' + lSpec(T) + '</li><li><b>Équipe :</b> ' + T.n + ' Morphs, ' + (mn === mx ? 'stade ' + mx : 'stades ' + mn + ' à ' + mx) + '</li><li><b>Réponses :</b> ' + (T.qcm ? 'quatre propositions' : 'à taper au clavier') + ', ' + (T.dur / 1000) + ' secondes</li></ul>';
+  if(T.fams){ h += '<div class="tm-tip"><strong>Astuce de ' + esc(T.name) + '.</strong> ' + T.fams.map(function(f){ return esc(FAM[f].mnemo); }).join(' ') + '</div>'; }
+  var ok = UI.arena.team.length > 0;
+  if(!ok){ h += '<p class="err">Choisis d\'abord ton équipe dans l\'arène.</p>'; }
+  h += '<div class="modal-actions"><button class="btn btn-coral" data-act="league-start"' + (ok ? '' : ' disabled') + '>' + (w ? 'Revanche' : 'Combattre') + '</button><button class="btn btn-ghost" data-act="close">Fermer</button></div></div>';
+  return h;
+}
+function leagueView(){
+  var tot = lCount(), nx = lNext();
+  var h = '<div class="lprog"><div><strong>' + tot + ' / ' + LEAGUE.length + ' insignes</strong><span class="small">' + (nx ? 'Prochain défi : ' + esc(nx.name) + ', ' + esc(nx.title) : 'Tu as battu toute la Ligue. Past Master !') + '</span></div><div class="insignes">' + LEAGUE.map(function(T){ return insigne(T, lBeaten(T)); }).join('') + '</div></div>';
+  LGROUPS.forEach(function(g){
+    var list = LEAGUE.filter(function(T){ return T.group === g[0]; });
+    h += '<div class="lgroup"><h2>' + g[1] + '</h2><span class="small">' + list.filter(lBeaten).length + ' / ' + list.length + '</span></div><p class="small" style="margin:-4px 0 8px">' + g[2] + '</p><div class="lcards">';
+    list.forEach(function(T){
+      var open = lUnlocked(T), won = lBeaten(T), cur = open && !won;
+      h += '<button class="lcard' + (open ? '' : ' locked') + (g[0] === 'champion' ? ' champ' : '') + '" data-act="trainer" data-arg="' + T.id + '" style="--pc:' + (open ? T.color : '#bdb8cc') + '">' +
+        '<span class="lst' + (won ? ' ok' : (cur ? ' new' : '')) + '">' + (won ? 'Battu' : (cur ? 'À défier' : 'Verrouillé')) + '</span>' +
+        portrait(T, g[0] === 'champion' ? 96 : 76, !open) + '<span class="lc-txt"><b>' + (open ? esc(T.name) : '???') + '</b><span class="lt">' + esc(T.title) + '</span></span></button>';
+    });
+    h += '</div>';
+  });
+  return h;
+}
+
 function beatenBy(t){ var k; for(k in BEATS){ if(BEATS.hasOwnProperty(k) && BEATS[k] === t){ return k; } } return null; }
 
 /* ---------- helpers ---------- */
@@ -718,7 +912,7 @@ function mult(att, def){ if(BEATS[att] === def){ return 1.5; } if(BEATS[def] ===
 /* ---------- state ---------- */
 var KEY = 'irregulons_v1';
 function defaults(){
-  return {v:1, onboarded:false, trainer:'', level:'5', mode:'saisie', voice:true, caught:{}, seen:{}, rest:{}, xp:0, wins:0, champ:0, evos:0, streak:0, best:0, badges:{}, unlockAll:false, mem:{}, caps:0, recalls:0, maxBox:0, counters:0, battles:0, perfect:0, comeback:0, days:[], listens:0, guide:0, typed:0, fast:0};
+  return {v:1, onboarded:false, trainer:'', level:'5', mode:'saisie', voice:true, caught:{}, seen:{}, rest:{}, xp:0, wins:0, champ:0, evos:0, streak:0, best:0, badges:{}, unlockAll:false, mem:{}, caps:0, recalls:0, maxBox:0, counters:0, battles:0, perfect:0, comeback:0, days:[], listens:0, guide:0, typed:0, fast:0, league:{}, leagueOpen:false};
 }
 function load(){
   var d = defaults();
@@ -734,6 +928,8 @@ var INTERVALS = [20 * HOUR, 3 * DAY, 7 * DAY, 21 * DAY];
 function migrate(){
   if(!S.mem || typeof S.mem !== 'object'){ S.mem = {}; }
   if(!(S.days instanceof Array)){ S.days = []; }
+  if(!S.league || typeof S.league !== 'object'){ S.league = {}; }
+  if(S.champ > 0){ S.leagueOpen = true; }
   if(!S.caps){ var nc = 0; for(var k in S.caught){ if(S.caught.hasOwnProperty(k) && S.caught[k] > 0){ nc++; } } S.caps = Math.max(0, nc - 1); }
   var dt = new Date(), today = dt.getFullYear() + '-' + (dt.getMonth() + 1) + '-' + dt.getDate();
   if(S.days.indexOf(today) < 0){ S.days.push(today); if(S.days.length > 400){ S.days.shift(); } }
@@ -746,7 +942,7 @@ function initUI(){
   return {tab:'explore', enc:null, evo:null, battle:null, modal:null, focus:false, timer:null,
     ob:{name:'', level:'5', starter:null, err:''},
     dex:{type:'all', fam:'all', status:'all', q:''},
-    arena:{diff:'normal', team:[]}, exportCode:'', importMsg:''};
+    arena:{diff:'normal', team:[], mode:'ligue', edit:false, last:null}, exportCode:'', importMsg:''};
 }
 var UI = initUI();
 var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -800,13 +996,53 @@ function blobPath(cx, cy, rx, ry, w){
 }
 function poly(pts){ return pts.map(function(p){ return f1(p[0]) + ',' + f1(p[1]); }).join(' '); }
 
+
+/* ---------- images optionnelles du dossier img/ (générées à part) ---------- */
+var ASSET = {}, ASSET_EXT = ['webp', 'png', 'jpg'];
+function asset(base){
+  var a = ASSET[base];
+  if(a){ return a.url; }
+  ASSET[base] = {url:null};
+  probeAsset(base, 0);
+  return null;
+}
+function probeAsset(base, i){
+  if(i >= ASSET_EXT.length){ return; }
+  var url = base + '.' + ASSET_EXT[i], im = new Image();
+  im.onload = function(){ ASSET[base].url = url; applyAsset(base, url); };
+  im.onerror = function(){ probeAsset(base, i + 1); };
+  im.src = url;
+}
+function assetAttr(base, mode){ return ' data-asset="' + base + '" data-am="' + mode + '"'; }
+function applyAsset(base, url){
+  var els = document.querySelectorAll('[data-asset="' + base + '"]');
+  for(var i = 0; i < els.length; i++){
+    var el = els[i], m = el.getAttribute('data-am');
+    el.removeAttribute('data-asset');
+    if(m === 'img'){ el.innerHTML = '<img src="' + url + '" alt="">'; }
+    else {
+      el.style.backgroundImage = 'url("' + url + '")';
+      if(m === 'sp'){ el.className = 'sp'; el.style.filter = 'none'; } else { el.className += ' has-bg'; }
+    }
+  }
+}
+function bgPart(base){
+  var u = asset(base);
+  return u ? {cls:' has-bg', style:'background-image:url(\'' + u + '\');', attr:''} : {cls:'', style:'', attr:assetAttr(base, 'bg')};
+}
+
 var SPMAP = JSON.parse(document.getElementById('sprite-map').textContent);
 function creatureSVG(v, st, size, label){
   st = st || 1; size = size || 160;
   var m = SPMAP[v.b] || ['golem', 0];
   var sc = st === 1 ? 74 : (st === 2 ? 88 : 100);
-  var f = m[1] ? 'filter:hue-rotate(' + m[1] + 'deg) saturate(1.15);' : '';
-  return '<span class="crit" role="img" aria-label="' + esc(label || stageName(v, st)) + '" style="width:' + size + 'px;height:' + size + 'px"><i class="sp sp-' + m[0] + '-' + st + '" style="width:' + sc + '%;height:' + sc + '%;' + f + '"></i></span>';
+  var base = 'img/morphs/' + v.b + '-' + st, u = asset(base), inner;
+  if(u){ inner = '<i class="sp" style="width:' + sc + '%;height:' + sc + '%;background-image:url(\'' + u + '\')"></i>'; }
+  else {
+    var f = m[1] ? 'filter:hue-rotate(' + m[1] + 'deg) saturate(1.15);' : '';
+    inner = '<i class="sp sp-' + m[0] + '-' + st + '" style="width:' + sc + '%;height:' + sc + '%;' + f + '"' + assetAttr(base, 'sp') + '></i>';
+  }
+  return '<span class="crit" role="img" aria-label="' + esc(label || stageName(v, st)) + '" style="width:' + size + 'px;height:' + size + 'px">' + inner + '</span>';
 }
 
 /* ---------- icons ---------- */
@@ -935,6 +1171,10 @@ mk('ct100', 'arena', 'Forteresse', 'Réussir 100 contres', TIER.g, 'jumeau', fun
 mk('perfect', 'arena', 'Sans une égratignure', 'Gagner un combat sans aucune erreur', TIER.g, 'legende', function(){ return S.perfect; }, 1);
 mk('perfect5', 'arena', 'Perfection', 'Gagner 5 combats sans aucune erreur', TIER.p, 'legende', function(){ return S.perfect; }, 5);
 mk('comeback', 'arena', 'Retour fracassant', 'Gagner avec un seul Morph encore debout', TIER.s, 'boomerang', function(){ return S.comeback; }, 1);
+mk('lg1', 'arena', 'Premier insigne', 'Battre un dresseur de la Ligue', TIER.b, 'boomerang', function(){ return lCount(); }, 1);
+mk('lg7', 'arena', 'À mi-chemin', 'Battre 7 dresseurs de la Route des Familles', TIER.s, 'boomerang', function(){ return lCount('route'); }, 7);
+mk('lg13', 'arena', 'Route des Familles', 'Battre les 13 dresseurs de la Route des Familles', TIER.g, 'legende', function(){ return lCount('route'); }, 13);
+mk('lg4', 'arena', 'Conseil des Quatre', 'Battre les 4 membres du Conseil', TIER.p, 'legende', function(){ return lCount('conseil'); }, 4);
 mk('ch', 'arena', 'Champion', 'Battre la Championne Lexa', TIER.g, 'legende', function(){ return S.champ; }, 1);
 mk('ch5', 'arena', 'Légende de l\'arène', 'Battre la Championne Lexa 5 fois', TIER.p, 'legende', function(){ return S.champ; }, 5);
 /* régularité et défis */
@@ -1094,7 +1334,8 @@ function viewEncounter(){
   var e = UI.enc, v = VERBS[e.id], done = e.phase === 'done';
   var cls = done ? (e.ok ? ' reveal' : ' sil fled') : ' sil bob';
   var sfx = done ? (e.ok ? '<span class="sfx">GET!!</span><span class="sfx sfx-jp">ゲット</span>' : '<span class="sfx sfx-sad">シーン…</span>') : '<span class="sfx">!?</span>';
-  var h = '<section class="enc"><div class="stage' + cls + '" style="' + tvars(v.type) + '">' + sfx + creatureSVG(v, 1, 190, done && e.ok ? null : 'Morph inconnu') + '</div>';
+  var zb = bgPart('img/decors/zone-' + (e.zone === 'all' ? 'partout' : e.zone));
+  var h = '<section class="enc"><div class="stage' + cls + zb.cls + '" style="' + tvars(v.type) + ';' + zb.style + '"' + zb.attr + '>' + sfx + creatureSVG(v, 1, 190, done && e.ok ? null : 'Morph inconnu') + '</div>';
   if(!done){
     h += '<p class="enc-kicker">Un Morph sauvage apparaît !</p><p class="meaning">« ' + esc(v.fr) + ' »</p><p class="q">Quel est son verbe de base en anglais ?</p>' + answerArea(e.opts, 'verbe de base');
     if(!e.opts){ h += e.hint ? '<p class="hint" aria-label="Indice">' + esc(hintStr(v.b)) + '</p>' : '<p class="center"><button class="btn-link" data-act="hint">Afficher un indice</button></p>'; }
@@ -1324,11 +1565,9 @@ function fullCard(v, st){
 }
 
 /* ---------- views: arena ---------- */
-var RIVALS = ['Dresseuse Maya', 'Dresseur Noé', 'Dresseuse Inès', 'Dresseur Sami', 'Dresseuse Lou', 'Dresseur Hugo', 'Dresseuse Jade', 'Dresseur Nathan'];
 var DIFFS = [
   {k:'facile', name:'Entraînement', desc:'Tu choisis la réponse parmi quatre propositions, en 20 secondes.'},
-  {k:'normal', name:'Défi', desc:'Tu tapes la réponse en 15 secondes.'},
-  {k:'champion', name:'Championne Lexa', desc:'Ses Légendaires sont au stade final. Tu tapes la réponse en 10 secondes.'}
+  {k:'normal', name:'Défi', desc:'Tu tapes la réponse en 15 secondes.'}
 ];
 function caughtList(){ return VERBS.filter(function(v){ return stageOf(v) > 0; }); }
 function autoTeam(){ UI.arena.team = caughtList().sort(function(a, b){ return stageOf(b) - stageOf(a) || Math.random() - 0.5; }).slice(0, 3).map(function(v){ return v.id; }); }
@@ -1337,13 +1576,23 @@ function viewArena(){
   var A = UI.arena, cl = caughtList();
   A.team = A.team.filter(function(id){ return stageOf(VERBS[id]) > 0; });
   if(!A.team.length && cl.length){ autoTeam(); }
-  var h = '<section class="intro"><h1>Arène</h1><p>Tour par tour. Pour attaquer, donne la forme demandée du verbe adverse. Puis l\'ennemi attaque : donne la forme demandée de ton Morph pour contrer.</p></section><p class="center" style="margin-top:-4px"><button class="btn-link" data-act="guide">Toutes les règles du combat</button></p>';
-  h += '<div class="diffs" role="group" aria-label="Difficulté">';
-  DIFFS.forEach(function(d){ h += '<button class="diff' + (A.diff === d.k ? ' on' : '') + '" data-act="diff" data-arg="' + d.k + '"><strong>' + d.name + '</strong><span>' + d.desc + '</span></button>'; });
-  h += '</div><div class="sec-title"><h2>Ton équipe</h2><button class="btn-link" data-act="team-auto">Équipe auto</button></div>';
-  h += '<p class="small" style="margin-top:-4px">Choisis jusqu\'à 3 Morphs. Plus ils sont évolués, plus ils ont de PV et d\'attaque.</p><div class="team-grid">';
-  cl.sort(function(a, b){ return stageOf(b) - stageOf(a) || a.num - b.num; }).forEach(function(v){ h += miniCard(v, 'team', A.team.indexOf(v.id) > -1).replace(/N° \d+/, A.team.indexOf(v.id) > -1 ? 'Choisi' : 'N° ' + pad(v.num)); });
-  h += '</div><div class="actions"><button class="btn btn-coral" data-act="battle-start"' + (A.team.length ? '' : ' disabled') + '>Lancer le combat</button></div>';
+  var bn = bgPart('img/decors/ligue-banniere');
+  var h = '<div class="lbanner' + bn.cls + '" style="' + bn.style + '"' + bn.attr + ' role="img" aria-label="La Ligue des dresseurs"></div>';
+  h += '<section class="intro"><h1>Arène</h1><p>Défie les dresseurs de la Ligue un par un pour gagner leurs insignes, ou lance un combat libre. Pour attaquer, donne la forme demandée du verbe adverse ; pour contrer, celle de ton Morph.</p></section><p class="center" style="margin-top:-4px"><button class="btn-link" data-act="guide">Toutes les règles du combat</button></p>';
+  h += '<div class="sec-title"><h2>Ton équipe</h2><span><button class="btn-link" data-act="team-auto">Équipe auto</button> · <button class="btn-link" data-act="team-edit">' + (A.edit ? 'Valider' : 'Changer') + '</button></span></div>';
+  if(A.edit){
+    h += '<p class="small" style="margin-top:-4px">Choisis jusqu\'à 3 Morphs. Plus ils sont évolués, plus ils ont de PV et d\'attaque.</p><div class="team-grid">';
+    cl.sort(function(a, b){ return stageOf(b) - stageOf(a) || a.num - b.num; }).forEach(function(v){ h += miniCard(v, 'team', A.team.indexOf(v.id) > -1).replace(/N° \d+/, A.team.indexOf(v.id) > -1 ? 'Choisi' : 'N° ' + pad(v.num)); });
+    h += '</div>';
+  } else if(A.team.length){
+    h += '<div class="team-grid">' + A.team.map(function(id){ var v = VERBS[id]; return miniCard(v, 'team', false).replace(/N° \d+/, 'Stade ' + stageOf(v)); }).join('') + '</div><p class="small">Touche un Morph pour le retirer, ou « Changer » pour choisir.</p>';
+  } else { h += '<div class="empty">Capture d\'abord un Morph en exploration.</div>'; }
+  h += '<div class="gtabs" role="group" aria-label="Mode" style="margin-top:18px"><button class="' + (A.mode === 'ligue' ? 'on' : '') + '" data-act="arena-mode" data-arg="ligue">Ligue des dresseurs</button><button class="' + (A.mode === 'libre' ? 'on' : '') + '" data-act="arena-mode" data-arg="libre">Combat libre</button></div>';
+  if(A.mode === 'libre'){
+    h += '<div class="diffs" role="group" aria-label="Difficulté">';
+    DIFFS.forEach(function(d){ h += '<button class="diff' + (A.diff === d.k ? ' on' : '') + '" data-act="diff" data-arg="' + d.k + '"><strong>' + d.name + '</strong><span>' + d.desc + '</span></button>'; });
+    h += '</div><p class="small">Ton adversaire : un dresseur de la Ligue déjà battu, avec des Morphs tirés au hasard à ton niveau.</p><div class="actions"><button class="btn btn-coral" data-act="battle-start"' + (A.team.length ? '' : ' disabled') + '>Lancer le combat</button></div>';
+  } else { h += leagueView(); }
   return h;
 }
 function toggleTeam(id){
@@ -1352,19 +1601,29 @@ function toggleTeam(id){
   render();
 }
 function fighter(id, st){ var v = VERBS[id]; return {id:id, st:st, hp:hp(v, st), max:hp(v, st)}; }
-function startBattle(){
+function startBattle(tid){
   var A = UI.arena;
   var team = A.team.filter(function(id){ return stageOf(VERBS[id]) > 0; });
   if(!team.length){ toast('Choisis au moins un Morph.'); return; }
   var me = team.map(function(id){ return fighter(id, stageOf(VERBS[id])); });
-  var avg = Math.round(me.reduce(function(s, f){ return s + f.st; }, 0) / me.length);
-  var ost = A.diff === 'champion' ? 3 : (A.diff === 'facile' ? Math.max(1, avg - 1) : avg);
-  var cand = A.diff === 'champion' ? pool().filter(function(v){ return v.type === 'legende'; }) : pool();
-  if(cand.length < 3){ cand = VERBS.filter(function(v){ return v.type === 'legende'; }); }
-  var opp = shuffle(cand).slice(0, 3).map(function(v){ return fighter(v.id, ost); });
+  var T = tid ? LIDX[tid] : null, opp, cfg;
+  if(T){
+    if(!lUnlocked(T)){ toast('Bats d\'abord ' + LEAGUE[T.i - 1].name + '.'); return; }
+    var st = lStages(T);
+    opp = lTeam(T).map(function(v, i){ return fighter(v.id, st[i] || st[0]); });
+    cfg = {qcm:T.qcm, dur:T.dur, rival:T.name, tid:T.id, face:T, xp:40 + 4 * T.i + (T.group === 'champion' ? 30 : 0),
+      deco:T.group === 'champion' ? 'img/decors/arene-championne' : (T.group === 'conseil' ? 'img/decors/arene-conseil' : 'img/decors/arene')};
+  } else {
+    var avg = Math.round(me.reduce(function(s, f){ return s + f.st; }, 0) / me.length);
+    var ost = A.diff === 'facile' ? Math.max(1, avg - 1) : avg;
+    var cand = pool(); if(cand.length < 3){ cand = VERBS; }
+    opp = shuffle(cand).slice(0, 3).map(function(v){ return fighter(v.id, ost); });
+    var done = LEAGUE.filter(function(L){ return L.group === 'route' && lBeaten(L); }), R = done.length ? pick(done) : PASSER;
+    cfg = {qcm:A.diff === 'facile', dur:A.diff === 'facile' ? 20000 : 15000, rival:R.name, tid:null, face:R, xp:40, deco:'img/decors/arene'};
+  }
+  A.last = tid || null;
   clearTimer();
-  UI.battle = {diff:A.diff, me:me, opp:opp, mi:0, oi:0, phase:'ask', q:null, fb:null, combo:0, errors:[], result:null, recruited:false, hitMe:false, hitOpp:false,
-    rival:A.diff === 'champion' ? 'Championne Lexa' : pick(RIVALS), turn:'me', blocked:false, counter:false};
+  UI.battle = {qcm:cfg.qcm, dur:cfg.dur, rival:cfg.rival, tid:cfg.tid, face:cfg.face, xp:cfg.xp, deco:cfg.deco, me:me, opp:opp, mi:0, oi:0, phase:'ask', q:null, fb:null, combo:0, errors:[], result:null, recruited:false, hitMe:false, hitOpp:false, turn:'me', blocked:false, counter:false, firstWin:false};
   newQuestion();
 }
 function newQuestion(){
@@ -1372,7 +1631,7 @@ function newQuestion(){
   var defend = b.turn === 'opp';
   var v = VERBS[defend ? b.me[b.mi].id : b.opp[b.oi].id], r = Math.random();
   var kind = r < 0.5 ? 'p' : 'pp';
-  b.q = {vid:v.id, kind:kind, defend:defend, move:pick(MOVES), deadline:null, dur:{facile:20000, normal:15000, champion:10000}[b.diff], opts:b.diff === 'facile' ? (kind === 'b' ? baseOptions(v) : formOptions(v, kind)) : null};
+  b.q = {vid:v.id, kind:kind, defend:defend, move:pick(MOVES), deadline:null, dur:b.dur, opts:b.qcm ? (kind === 'b' ? baseOptions(v) : formOptions(v, kind)) : null};
   b.phase = 'ask'; b.fb = null; b.hitMe = false; b.hitOpp = false; b.counter = false;
   UI.focus = true; render();
 }
@@ -1393,9 +1652,10 @@ function viewBattle(){
   var defending = b.phase === 'ask' && b.q.defend;
   var oppSfx = b.hitOpp ? '<span class="sfx sfx-sm">' + (b.counter ? 'CONTRE!' : 'BAM!') + '</span>' : (defending ? '<span class="sfx sfx-sm" style="color:#ff3d7f">ゴゴゴ</span>' : '');
   var meSfx = b.hitMe ? '<span class="sfx sfx-sm" style="color:#ff3d7f">ドカッ</span>' : (b.blocked ? '<span class="sfx sfx-sm" style="color:#19c3e6">ガード!</span>' : '');
+  var bg = bgPart(b.deco);
   var h = '<div class="sec-title" style="margin-top:12px"><h2>' + esc(b.rival) + '</h2><button class="btn-link" data-act="battle-quit">Abandonner</button></div>';
-  h += '<div class="field' + (defending ? ' danger' : '') + '"><span class="vs">VS</span>';
-  h += '<div class="fighter opp"><div class="fbox"><div class="trainer-name">' + esc(b.rival) + '</div><div class="fbox-top"><b>' + esc(stageName(vo, op.st)) + '</b>' + stagePips(op.st) + typeDisc(vo.type, 12) + '</div>' + hpBar(op) + pips(b.opp) + '</div><div class="crit-wrap' + (b.hitOpp ? ' hit' : '') + (defending ? ' lunge' : '') + '">' + oppSfx + creatureSVG(vo, op.st, 118) + '</div></div>';
+  h += '<div class="field' + (defending ? ' danger' : '') + bg.cls + '" style="' + bg.style + '"' + bg.attr + '><span class="vs">VS</span>';
+  h += '<div class="fighter opp"><div class="fbox"><div class="trainer-name opp-id">' + portrait(b.face, 26) + esc(b.rival) + '</div><div class="fbox-top"><b>' + esc(stageName(vo, op.st)) + '</b>' + stagePips(op.st) + typeDisc(vo.type, 12) + '</div>' + hpBar(op) + pips(b.opp) + '</div><div class="crit-wrap' + (b.hitOpp ? ' hit' : '') + (defending ? ' lunge' : '') + '">' + oppSfx + creatureSVG(vo, op.st, 118) + '</div></div>';
   h += '<div class="fighter me"><div class="fbox"><div class="trainer-name">' + esc(S.trainer) + '</div><div class="fbox-top"><b>' + esc(stageName(vm, me.st)) + '</b>' + stagePips(me.st) + typeDisc(vm.type, 12) + '</div>' + hpBar(me) + pips(b.me) + '</div><div class="crit-wrap' + (b.hitMe ? ' hit' : '') + '">' + meSfx + creatureSVG(vm, me.st, 118) + '</div></div>';
   h += '</div><div class="qpanel' + (defending ? ' qdef' : '') + '">';
   if(b.phase === 'ask'){
@@ -1480,14 +1740,22 @@ function endBattle(win){
   b.phase = 'end'; b.result = win; S.battles++;
   if(win && !b.errors.length){ S.perfect++; }
   if(win && b.me.length > 1 && b.me.filter(function(f){ return f.hp > 0; }).length === 1){ S.comeback++; }
-  if(win){ S.wins++; S.xp += 40 + (b.diff === 'champion' ? 30 : 0); if(b.diff === 'champion'){ S.champ++; } }
+  if(win){
+    S.wins++; S.xp += b.xp;
+    if(b.tid){ b.firstWin = !lWins(LIDX[b.tid]); S.league[b.tid] = lWins(LIDX[b.tid]) + 1; if(b.tid === 'lexa'){ S.champ++; } }
+  }
   else { S.xp += 5; }
   save(); render(); checkBadges(); window.scrollTo(0, 0);
 }
 function viewResult(){
   var b = UI.battle, h = '<section class="enc">';
   h += '<h1 class="result-title' + (b.result ? '' : ' lose') + '">' + (b.result ? 'Victoire !' : 'Défaite…') + '</h1>';
-  h += '<p class="center">' + (b.result ? 'Tu as battu ' + esc(b.rival) + '. +' + (40 + (b.diff === 'champion' ? 30 : 0)) + ' XP.' : esc(b.rival) + ' l\'emporte cette fois. Révise les verbes ci-dessous et retente ta chance. +5 XP.') + '</p>';
+  h += '<div class="res-face">' + portrait(b.face, 92) + '<p class="bubble">« ' + esc(b.result ? b.face.win : b.face.lose) + ' »</p></div>';
+  h += '<p class="center">' + (b.result ? 'Tu as battu ' + esc(b.rival) + '. +' + b.xp + ' XP.' : esc(b.rival) + ' l\'emporte cette fois. Révise les verbes ci-dessous et retente ta chance. +5 XP.') + '</p>';
+  if(b.result && b.firstWin){
+    var T = LIDX[b.tid], nx = LEAGUE[T.i + 1];
+    h += '<div class="qpanel"><div class="ins-new">' + insigne(T, true) + '<span>Insigne de ' + esc(T.name) + ' obtenu !' + (nx ? '<br><span class="small">Nouveau défi débloqué : ' + esc(nx.name) + ', ' + esc(nx.title) + '.</span>' : '') + '</span></div></div>';
+  }
   if(b.result && !b.recruited){
     var rec = b.opp.filter(function(f){ return !stageOf(VERBS[f.id]); });
     if(rec.length){
@@ -1501,7 +1769,7 @@ function viewResult(){
   if(errs.length){
     h += '<ul class="recap">' + errs.map(function(e){ var v = VERBS[e.vid]; return '<li><span><b>' + esc(v.b) + ' › ' + esc(disp(v.p)) + ' › ' + esc(disp(v.pp)) + '</b><br><span class="small">« ' + esc(v.fr) + ' », famille ' + esc(FAM[v.fam].name) + '</span></span>' + speakBtn(v, 'all') + '</li>'; }).join('') + '</ul>';
   } else { h += '<p class="small">Un sans-faute. Tes Morphs sont fiers de toi.</p>'; }
-  h += '</div><div class="actions"><button class="btn btn-coral" data-act="rematch">Nouveau combat</button><button class="btn btn-ghost" data-act="battle-quit">Retour à l\'arène</button></div></section>';
+  h += '</div><div class="actions"><button class="btn btn-coral" data-act="rematch">' + (b.tid ? (b.result ? 'Rejouer contre ' + esc(b.rival) : 'Revanche') : 'Nouveau combat') + '</button><button class="btn btn-ghost" data-act="battle-quit">Retour à l\'arène</button></div></section>';
   return h;
 }
 function recruit(id){
@@ -1595,7 +1863,7 @@ function guideJeu(){
   var h = gpanel('1. Capturer', '<p>En <b>exploration</b>, un Morph sauvage apparaît avec son sens en français. Donne son <b>verbe de base</b> en anglais pour le capturer. Raté, il s\'enfuit… et reviendra.</p>', '#19c3e6');
   h += gpanel('2. Faire évoluer', '<p>Chaque Morph a trois stades, comme les trois formes du verbe :</p><div class="chain chain-big">' + [1, 2, 3].map(function(s, i){ return (i ? '<span class="chain-arr">›</span>' : '') + '<span class="chain-step">' + creatureSVG(go, s, 62) + '<small>' + esc([go.b, go.p, go.pp][i]) + '</small></span>'; }).join('') + '</div><p>Au <b>labo</b>, donne le <b>prétérit</b> pour la 1re évolution, puis le <b>participe passé</b> pour la 2e. Tu as ' + (EVO_TIME / 1000) + ' secondes. Quitter l\'appli ou abandonner pendant une question compte comme une erreur.</p>', '#ff8a1f');
   h += gpanel('3. Prouver qu\'on s\'en souvient', '<p>Le lendemain d\'une évolution, un <b>rappel</b> repose la question, sans aide. Réussi : le souvenir est consolidé (prochain rappel dans 3, puis 7, puis 21 jours). Raté : le Morph <b>perd son évolution</b>.</p><p>La 2e évolution n\'est possible qu\'après le rappel réussi du prétérit. Un Morph au stade final qui réussit son rappel est <b>maîtrisé</b> : sa carte devient holographique.</p>', '#9b5cff');
-  h += gpanel('4. Combattre dans l\'arène', '<p>Le combat se joue <b>tour par tour</b>.</p><ul class="glist"><li><b>Ton tour :</b> donne la forme demandée du verbe adverse. Juste, tu attaques. Faux, ton attaque rate.</li><li><b>Tour de l\'ennemi :</b> il attaque ! Donne la forme demandée de <b>ton</b> Morph pour <b>contrer</b> : tu pares le coup et tu ripostes. Faux, tu encaisses les dégâts.</li><li>Les bonnes réponses d\'affilée font monter le <b>combo</b> (plus de dégâts).</li><li>Plus un Morph est évolué, plus il a de PV et d\'attaque.</li><li>Rater un verbe que tu possèdes déclenche un rappel au labo.</li></ul>', '#14c2a3');
+  h += gpanel('4. Combattre dans l\'arène', '<p>Le combat se joue <b>tour par tour</b>.</p><ul class="glist"><li><b>Ton tour :</b> donne la forme demandée du verbe adverse. Juste, tu attaques. Faux, ton attaque rate.</li><li><b>Tour de l\'ennemi :</b> il attaque ! Donne la forme demandée de <b>ton</b> Morph pour <b>contrer</b> : tu pares le coup et tu ripostes. Faux, tu encaisses les dégâts.</li><li>Les bonnes réponses d\'affilée font monter le <b>combo</b> (plus de dégâts).</li><li>Plus un Morph est évolué, plus il a de PV et d\'attaque.</li><li>Rater un verbe que tu possèdes déclenche un rappel au labo.</li></ul><p><b>La Ligue des dresseurs :</b> 13 dresseurs sur la Route des Familles (un par famille de verbes), puis le Conseil des Quatre et la Championne Lexa. Chaque victoire rapporte un insigne et débloque le dresseur suivant. Le <b>combat libre</b> reste ouvert à tout moment pour t\'entraîner.</p>', '#14c2a3');
   h += gpanel('5. Les types', '<p>Chaque type correspond à la façon dont le verbe change :</p><div class="tgrid">' + TYPE_ORDER.map(function(t){ return '<div class="tcell" style="--tc:' + TYPES[t].color + '">' + typeChip(t) + '<b>' + TYPES[t].pat + '</b><span>' + esc(TYPES[t].desc) + '</span></div>'; }).join('') + '</div><p><b>Avantages :</b> Jumeau bat Roc, Roc bat Boomerang, Boomerang bat Légendaire, Légendaire bat Jumeau. Une attaque avec avantage fait ×1,5 de dégâts, avec désavantage ×0,75.</p>', '#a3876b');
   return h;
 }
@@ -1628,6 +1896,8 @@ function renderModal(){
   } else if(m.kind === 'locked'){
     v = VERBS[m.id];
     inner = '<div class="sheet center"><div class="stage sil" style="' + tvars(v.type) + '">' + creatureSVG(v, 1, 150, 'Morph inconnu') + '</div><h2 style="margin-top:12px">N° ' + pad(v.num) + ' : pas encore capturé</h2><p>' + (S.seen[v.id] ? 'Tu l\'as déjà croisé. Son sens : « ' + esc(v.fr) + ' ».' : 'Tu ne l\'as encore jamais croisé.') + ' Cherche-le en exploration, du côté des ' + TYPES[v.type].plural + '.</p><div class="modal-actions"><button class="btn" data-act="close">Fermer</button></div></div>';
+  } else if(m.kind === 'trainer'){
+    inner = trainerSheet(LIDX[m.id]);
   } else if(m.kind === 'reset'){
     inner = '<div class="sheet"><h2>Tout effacer ?</h2><p>Captures, évolutions, badges et XP seront supprimés de cet appareil. Pense à copier ton code de sauvegarde avant.</p><div class="modal-actions"><button class="btn btn-coral" data-act="reset-do">Tout effacer</button><button class="btn btn-ghost" data-act="close">Annuler</button></div></div>';
   }
@@ -1721,7 +1991,12 @@ function handle(act, arg){
     case 'diff': UI.arena.diff = arg; render(); break;
     case 'team': toggleTeam(parseInt(arg, 10)); break;
     case 'team-auto': autoTeam(); render(); break;
-    case 'battle-start': case 'rematch': startBattle(); window.scrollTo(0, 0); break;
+    case 'battle-start': startBattle(null); window.scrollTo(0, 0); break;
+    case 'rematch': startBattle(UI.arena.last); window.scrollTo(0, 0); break;
+    case 'arena-mode': UI.arena.mode = arg; render(); break;
+    case 'team-edit': UI.arena.edit = !UI.arena.edit; render(); break;
+    case 'trainer': UI.modal = {kind:'trainer', id:arg}; renderModal(); break;
+    case 'league-start': id = UI.modal.id; UI.modal = null; renderModal(); startBattle(id); window.scrollTo(0, 0); break;
     case 'battle-next': battleNext(); break;
     case 'battle-quit': clearTimer(); UI.battle = null; render(); break;
     case 'recruit': recruit(parseInt(arg, 10)); break;
